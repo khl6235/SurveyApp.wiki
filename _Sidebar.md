@@ -12,3 +12,4 @@
   - [1/6](https://github.com/khl6235/SurveyApp/wiki/1.6)
   - [1/7](https://github.com/khl6235/SurveyApp/wiki/1.7)
   - [1/8](https://github.com/khl6235/SurveyApp/wiki/1.8)
+  - [1/11](https://github.com/khl6235/SurveyApp/wiki/1.11)
