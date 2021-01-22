@@ -9,3 +9,4 @@
   - [12/30](https://github.com/khl6235/SurveyApp/wiki/12.30)
   - [1/4](https://github.com/khl6235/SurveyApp/wiki/1.4)
   - [1/5](https://github.com/khl6235/SurveyApp/wiki/1.5)
+  - [1/6](https://github.com/khl6235/SurveyApp/wiki/1.6)
